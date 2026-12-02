@@ -1,0 +1,372 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Información sobre el Gran Premio de España de MotoGP y el ambiente motero de Jerez de la Frontera.">
+    <title>Jerez sobre ruedas | Día de las motos</title>
+
+    <style>
+        /* ESTILO GENERAL */
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            color: #242424;
+            background-color: #ffffff;
+            line-height: 1.6;
+        }
+
+        /* CABECERA: mantiene la estructura sencilla del archivo de referencia */
+        header {
+            width: 82%;
+            margin: 45px auto 0;
+        }
+
+        header h1 {
+            font-size: 26px;
+            margin: 0 0 14px;
+            letter-spacing: 1px;
+        }
+
+        header hr,
+        footer hr {
+            border: 0;
+            border-top: 1px solid #888888;
+            width: 100%;
+        }
+
+        /* DISTRIBUCIÓN: menú lateral y contenido */
+        .distribucion {
+            width: 82%;
+            margin: 28px auto 0;
+            display: grid;
+            grid-template-columns: 190px minmax(0, 1fr);
+            gap: 28px;
+            align-items: start;
+        }
+
+        /* MENÚ LATERAL */
+        .menu-lateral {
+            padding: 17px;
+            border: 1px solid #c9c9c9;
+            border-left: 4px solid #a51f25;
+            border-radius: 5px;
+            background-color: #fafafa;
+        }
+
+        .menu-lateral h2 {
+            margin: 0 0 12px;
+            font-size: 17px;
+        }
+
+        .menu-lateral a {
+            display: block;
+            padding: 9px 10px;
+            color: #8d171d;
+            text-decoration: none;
+            border: 1px solid #dddddd;
+            border-radius: 4px;
+            background-color: #ffffff;
+            font-size: 14px;
+            font-weight: bold;
+        }
+
+        .menu-lateral a:hover {
+            background-color: #f3e8e8;
+        }
+
+        /* CONTENIDO PRINCIPAL */
+        main {
+            min-width: 0;
+        }
+
+        .introduccion {
+            max-width: 900px;
+        }
+
+        .introduccion h2,
+        section h2 {
+            font-size: 20px;
+            margin-bottom: 8px;
+        }
+
+        main p {
+            font-size: 15px;
+        }
+
+        .fecha {
+            display: inline-block;
+            margin: 8px 0 14px;
+            padding: 8px 13px;
+            color: #ffffff;
+            background-color: #a51f25;
+            border-radius: 4px;
+            font-weight: bold;
+        }
+
+        /* TARJETAS DE LUGARES */
+        section {
+            margin-top: 34px;
+        }
+
+        .contenedor-tarjetas {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+            gap: 18px;
+            margin-top: 18px;
+        }
+
+        article {
+            border: 1px solid #c9c9c9;
+            border-top: 4px solid #a51f25;
+            border-radius: 5px;
+            padding: 16px;
+            background-color: #fafafa;
+        }
+
+        article h3 {
+            margin: 0 0 8px;
+            font-size: 17px;
+        }
+
+        article p {
+            margin: 0;
+            font-size: 14px;
+        }
+
+        /* SORTEO */
+        .sorteo {
+            margin-top: 35px;
+            padding: 22px;
+            border: 2px solid #a51f25;
+            border-radius: 6px;
+            background-color: #fff8f8;
+        }
+
+        .sorteo h2 {
+            margin-top: 0;
+        }
+
+        .premio {
+            margin: 12px 0;
+            font-size: 19px;
+            font-weight: bold;
+            color: #8d171d;
+        }
+
+        .bases {
+            font-size: 13px;
+            color: #555555;
+        }
+
+        /* DATOS EXTRA */
+        .datos {
+            margin-top: 35px;
+            padding: 18px 20px;
+            border-left: 4px solid #a51f25;
+            background-color: #f3f3f3;
+        }
+
+        .datos ul {
+            padding-left: 21px;
+            margin-bottom: 0;
+        }
+
+        .aviso {
+            font-size: 13px;
+            color: #555555;
+            margin-top: 15px;
+        }
+
+        a {
+            color: #8d171d;
+        }
+
+        /* PIE DE PÁGINA: misma disposición general que el original */
+        footer {
+            width: 82%;
+            margin: 48px auto 25px;
+        }
+
+        footer p {
+            font-size: 13px;
+            margin-top: 18px;
+        }
+
+        @media (max-width: 760px) {
+            header,
+            .distribucion,
+            footer {
+                width: 90%;
+            }
+
+            .distribucion {
+                grid-template-columns: 1fr;
+                gap: 18px;
+            }
+
+            .menu-lateral {
+                order: -1;
+            }
+
+            header {
+                margin-top: 28px;
+            }
+
+            header h1 {
+                font-size: 22px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <header>
+        <h1>JEREZ SOBRE RUEDAS</h1>
+        <hr>
+    </header>
+
+    <div class="distribucion">
+        <aside class="menu-lateral">
+            <h2>Navegación</h2>
+            <a href="jere.html">← Volver al menú principal</a>
+        </aside>
+
+        <main>
+        <div class="introduccion">
+            <h2>El ambiente del motociclismo en Jerez</h2>
+            <p>
+                Cada año, Jerez de la Frontera se convierte en uno de los grandes puntos
+                de encuentro para los aficionados al motociclismo con la celebración del
+                Gran Premio de España de MotoGP. Durante esos días, visitantes de muchos
+                lugares llegan a la ciudad para disfrutar de las carreras, conocer sus
+                calles y vivir el ambiente motero.
+            </p>
+            <p class="fecha">Próxima cita: del 7 al 9 de mayo de 2027</p>
+            <p>
+                La actividad deportiva se desarrolla en el Circuito de Jerez-Ángel Nieto,
+                pero la visita también es una oportunidad para descubrir el centro
+                histórico, sus plazas y algunos de sus monumentos más conocidos.
+            </p>
+        </div>
+
+        <section>
+            <h2>Lugares destacados</h2>
+            <p>Estos son algunos lugares que merece la pena conocer durante una visita a Jerez:</p>
+
+            <div class="contenedor-tarjetas">
+                <article>
+                    <h3>Circuito de Jerez-Ángel Nieto</h3>
+                    <p>
+                        Es el escenario del Gran Premio de España. Allí se celebran los
+                        entrenamientos y las carreras, y se reúnen aficionados llegados
+                        de distintos lugares.
+                    </p>
+                </article>
+
+                <article>
+                    <h3>Plaza del Arenal</h3>
+                    <p>
+                        Es una de las plazas principales de la ciudad y un buen punto
+                        para comenzar a recorrer el centro histórico y sus calles.
+                    </p>
+                </article>
+
+                <article>
+                    <h3>Alameda Vieja y Alcázar</h3>
+                    <p>
+                        Una zona monumental y de paseo. El Alcázar conserva construcciones
+                        de origen almohade y permite conocer parte de la historia de Jerez.
+                    </p>
+                </article>
+
+                <article>
+                    <h3>Catedral de Jerez</h3>
+                    <p>
+                        Está muy cerca del Alcázar. Su arquitectura combina elementos
+                        góticos, barrocos y neoclásicos, y es uno de los monumentos
+                        más reconocibles de la ciudad.
+                    </p>
+                </article>
+
+                <article>
+                    <h3>Calle Larga</h3>
+                    <p>
+                        Es una de las principales calles comerciales de Jerez. Sus
+                        establecimientos y su ambiente permiten conocer la vida diaria
+                        del centro.
+                    </p>
+                </article>
+
+                <article>
+                    <h3>Alameda Cristina</h3>
+                    <p>
+                        Una plaza y zona de paseo desde la que se puede continuar
+                        descubriendo el centro y acercarse a los Claustros de Santo Domingo.
+                    </p>
+                </article>
+            </div>
+        </section>
+
+        <section class="sorteo" id="sorteo">
+            <h2>¡Sorteo de 2 entradas para el circuito!</h2>
+            <p>
+                ¿Te gustaría vivir el ambiente de MotoGP en directo? En esta sección
+                anunciamos un sorteo de dos entradas para disfrutar de una jornada
+                de motociclismo en el Circuito de Jerez-Ángel Nieto.
+            </p>
+            <p class="premio">Premio: 2 entradas para el circuito</p>
+            <p>
+                Consulta las bases, las fechas de participación y las condiciones
+                de la promoción con la organización antes de participar.
+            </p>
+            <p class="bases">
+                Nota: este apartado es una propuesta informativa para la página web.
+                No recoge participaciones ni realiza un sorteo real. Para activarlo
+                sería necesario añadir un sistema de inscripción seguro y publicar
+                unas bases oficiales con fechas, requisitos y método de elección
+                de la persona ganadora.
+            </p>
+        </section>
+
+        <section class="datos">
+            <h2>Datos curiosos del circuito</h2>
+            <ul>
+                <li>El circuito se inauguró en 1986 y acogió su primer Gran Premio en 1987.</li>
+                <li>Su trazado principal tiene aproximadamente 4,42 kilómetros.</li>
+                <li>Cuenta con 13 curvas: 8 a la derecha y 5 a la izquierda.</li>
+                <li>La recta más larga mide alrededor de 607 metros.</li>
+                <li>El Gran Premio de Jerez es una de las citas más conocidas del calendario motociclista.</li>
+            </ul>
+            <p class="aviso">
+                Las fechas indicadas corresponden al Gran Premio de España de MotoGP de 2027.
+                Para consultar horarios, accesos y actividades concretas, revisa la información
+                oficial antes de la visita.
+            </p>
+        </section>
+
+        <section>
+            <h2>Más información</h2>
+            <p>
+                Puedes consultar las novedades y los detalles del evento en la
+                <a href="https://circuitodejerez.com/event/gran-premio-de-espana-de-motogp-2027-2/" target="_blank" rel="noopener noreferrer">web del Circuito de Jerez</a>
+                y en la
+                <a href="https://www.motogp.com/es/calendar/2027/event/espana/a86a970e-bcb1-4f61-a401-6a1d440537a3" target="_blank" rel="noopener noreferrer">web oficial de MotoGP</a>.
+                Para organizar un recorrido por la ciudad, también puedes visitar
+                <a href="https://www.turismojerez.com/" target="_blank" rel="noopener noreferrer">Turismo de Jerez</a>.
+            </p>
+        </section>
+        </main>
+    </div>
+
+    <footer>
+        <hr>
+        <p>Copyright © 2026 Jerez sobre ruedas</p>
+    </footer>
+</body>
+</html>
