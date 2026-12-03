@@ -1,0 +1,442 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Información sobre las zambombas de Jerez de la Frontera: la Navidad flamenca de la ciudad.">
+    <title>Zambombas de Jerez | Navidad flamenca</title>
+
+    <style>
+        /* ESTILO GENERAL */
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            background-image:
+                linear-gradient(rgba(255, 255, 255, 0.6), rgba(255, 255, 255, 0.6)),
+                url("jrz.png");
+            background-size: cover;
+            background-position: center;
+            background-repeat: no-repeat;
+            background-attachment: fixed;
+        }
+
+        /* CABECERA */
+        header {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            background-color: #f2f2f2d2;
+            width: 100%;
+            height: 75px;
+        }
+
+        header img {
+            height: 200px;
+            width: auto;
+        }
+
+        /* TÍTULO bajo la cabecera */
+        .titulo {
+            width: 82%;
+            margin: 45px auto 0;
+        }
+
+        .titulo h1 {
+            font-size: 26px;
+            margin: 0 0 14px;
+            letter-spacing: 1px;
+        }
+
+        .titulo hr {
+            border: 0;
+            border-top: 1px solid gray;
+            width: 100%;
+        }
+
+        /* DISTRIBUCIÓN: menú lateral y contenido */
+        .distribucion {
+            width: 82%;
+            margin: 28px auto 0;
+            display: grid;
+            grid-template-columns: 190px minmax(0, 1fr);
+            gap: 28px;
+            align-items: start;
+        }
+
+        /* MENÚ LATERAL */
+        .menu-lateral {
+            padding: 17px;
+            border: 1px solid #c9c9c9;
+            border-left: 4px solid #2e6b3a;
+            border-radius: 5px;
+            background-color: #fafafa;
+        }
+
+        .menu-lateral h2 {
+            margin: 0 0 12px;
+            font-size: 17px;
+        }
+
+        .menu-lateral a {
+            display: block;
+            padding: 9px 10px;
+            color: #1f4d29;
+            text-decoration: none;
+            border: 1px solid #dddddd;
+            border-radius: 4px;
+            background-color: #ffffff;
+            font-size: 14px;
+            font-weight: bold;
+        }
+
+        .menu-lateral a:hover {
+            background-color: #e6f2e8;
+        }
+
+        /* CONTENIDO PRINCIPAL */
+        main {
+            min-width: 0;
+        }
+
+        .introduccion {
+            max-width: 900px;
+        }
+
+        .introduccion h2,
+        section h2 {
+            font-size: 20px;
+            margin-bottom: 8px;
+        }
+
+        main p {
+            font-size: 15px;
+        }
+
+        .fecha {
+            display: inline-block;
+            margin: 8px 0 14px;
+            padding: 8px 13px;
+            color: #ffffff;
+            background-color: #2e6b3a;
+            border-radius: 4px;
+            font-weight: bold;
+        }
+
+        /* TARJETAS */
+        section {
+            margin-top: 34px;
+        }
+
+        .contenedor-tarjetas {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+            gap: 18px;
+            margin-top: 18px;
+        }
+
+        article {
+            border: 1px solid #c9c9c9;
+            border-top: 4px solid #2e6b3a;
+            border-radius: 5px;
+            padding: 16px;
+            background-color: #fafafa;
+        }
+
+        article h3 {
+            margin: 0 0 8px;
+            font-size: 17px;
+        }
+
+        article p {
+            margin: 0;
+            font-size: 14px;
+        }
+
+        /* CÓMO VIVIRLA */
+        .consejos {
+            margin-top: 35px;
+            padding: 22px;
+            border: 2px solid #2e6b3a;
+            border-radius: 6px;
+            background-color: #f6fbf6;
+        }
+
+        .consejos h2 {
+            margin-top: 0;
+        }
+
+        .consejos ul {
+            padding-left: 21px;
+            margin-bottom: 0;
+        }
+
+        /* FORMULARIO */
+        .formulario {
+            margin-top: 35px;
+            padding: 20px;
+            border: 1px solid #c9c9c9;
+            border-top: 4px solid #2e6b3a;
+            background-color: #fafafa;
+        }
+
+        .formulario h2 {
+            margin-top: 0;
+        }
+
+        .formulario input[type="text"],
+        .formulario input[type="email"],
+        .formulario textarea {
+            width: 300px;
+            max-width: 100%;
+        }
+
+        .formulario button {
+            padding: 8px 20px;
+            background-color: #2e6b3a;
+            color: white;
+            border: 0;
+        }
+
+        /* DATOS EXTRA */
+        .datos {
+            margin-top: 35px;
+            padding: 18px 20px;
+            border-left: 4px solid #2e6b3a;
+            background-color: #f3f3f3;
+        }
+
+        .datos ul {
+            padding-left: 21px;
+            margin-bottom: 0;
+        }
+
+        .aviso {
+            font-size: 13px;
+            color: #555555;
+            margin-top: 15px;
+        }
+
+        a {
+            color: #1f4d29;
+        }
+
+        /* PIE DE PÁGINA */
+        footer {
+            background-color: #f2f2f2d2;
+            padding: 6px 12px;
+            width: 100%;
+            margin: 48px 0 0;
+        }
+
+        footer p {
+            font-size: 13px;
+            margin: 8px 0;
+        }
+
+        @media (max-width: 760px) {
+            .titulo,
+            .distribucion {
+                width: 90%;
+            }
+
+            .distribucion {
+                grid-template-columns: 1fr;
+                gap: 18px;
+            }
+
+            .menu-lateral {
+                order: -1;
+            }
+
+            .titulo {
+                margin-top: 28px;
+            }
+
+            .titulo h1 {
+                font-size: 22px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <header>
+        <div class="logo">
+            <img src="logo.png" alt="Logo de la página" width="100">
+        </div>
+    </header>
+
+    <div class="titulo">
+        <h1>ZAMBOMBAS DE JEREZ</h1>
+        <hr>
+    </div>
+
+    <div class="distribucion">
+        <aside class="menu-lateral">
+            <h2>Navegación</h2>
+            <a href="jerez.html">← Volver al menú principal</a>
+        </aside>
+
+        <main>
+        <div class="introduccion">
+            <h2>La Navidad flamenca de Jerez</h2>
+            <p>
+                Las zambombas son una de las tradiciones navideñas más especiales de
+                Jerez de la Frontera. Son reuniones en las que vecinos y visitantes se
+                juntan alrededor de la música para cantar villancicos con aire flamenco,
+                acompañados de palmas, panderetas y, por supuesto, la zambomba que da
+                nombre a la fiesta.
+            </p>
+            <p class="fecha">Cuándo: durante las semanas previas a la Navidad</p>
+            <p>
+                Se celebran en plazas, calles, bares, peñas flamencas y patios de la
+                ciudad, y cada año reúnen a mucha gente que quiere vivir una Navidad
+                muy distinta a la de otros lugares.
+            </p>
+        </div>
+
+        <section>
+            <h2>Qué hace especiales las zambombas</h2>
+            <p>Estos son algunos elementos que no pueden faltar en una zambomba jerezana:</p>
+
+            <div class="contenedor-tarjetas">
+                <article>
+                    <h3>La zambomba</h3>
+                    <p>
+                        Es un instrumento de percusión por fricción: se frota con la mano
+                        una varilla unida a una membrana, y produce un sonido grave y
+                        muy característico.
+                    </p>
+                </article>
+
+                <article>
+                    <h3>Villancicos flamencos</h3>
+                    <p>
+                        Los villancicos se cantan con los ritmos y los aires del flamenco,
+                        como las bulerías, lo que les da un sabor propio de Jerez.
+                    </p>
+                </article>
+
+                <article>
+                    <h3>Instrumentos de la fiesta</h3>
+                    <p>
+                        Además de la zambomba, es habitual escuchar panderos, palmas y
+                        elementos sencillos como la botella de anís o el almirez.
+                    </p>
+                </article>
+
+                <article>
+                    <h3>Los barrios flamencos</h3>
+                    <p>
+                        Barrios como Santiago y San Miguel son cuna del flamenco jerezano
+                        y un lugar muy asociado a esta tradición.
+                    </p>
+                </article>
+
+                <article>
+                    <h3>Comida y bebida</h3>
+                    <p>
+                        La fiesta suele acompañarse de dulces navideños tradicionales y de
+                        productos de la tierra, como los vinos de Jerez.
+                    </p>
+                </article>
+
+                <article>
+                    <h3>Ambiente de calle</h3>
+                    <p>
+                        Es una fiesta participativa: cualquiera puede acercarse, escuchar,
+                        dar palmas y animarse a cantar.
+                    </p>
+                </article>
+            </div>
+        </section>
+
+        <section class="consejos" id="consejos">
+            <h2>Cómo vivir una zambomba</h2>
+            <p>
+                Si es la primera vez que vas, estos consejos te ayudarán a disfrutarla mejor:
+            </p>
+            <ul>
+                <li>Consulta el programa oficial para saber dónde y cuándo se celebran.</li>
+                <li>Llega con tiempo: los espacios más conocidos se llenan pronto.</li>
+                <li>Abrígate, porque muchas zambombas se celebran al aire libre.</li>
+                <li>Participa con las palmas y respeta a quienes cantan y tocan.</li>
+                <li>Si bebes alcohol, hazlo con moderación y no conduzcas después.</li>
+            </ul>
+        </section>
+
+        <section class="datos">
+            <h2>Datos curiosos</h2>
+            <ul>
+                <li>La zambomba flamenca de Jerez es una tradición de origen popular que se ha transmitido de generación en generación.</li>
+                <li>El flamenco es el hilo conductor de la fiesta: aquí los villancicos se cantan con compás.</li>
+                <li>Muchas zambombas se organizan en peñas, bares y patios, y no solo en grandes escenarios.</li>
+                <li>Es una celebración muy ligada a la vida de barrio y a la convivencia entre vecinos.</li>
+            </ul>
+            <p class="aviso">
+                Las fechas, los lugares y los horarios cambian cada año. Antes de ir,
+                revisa la información oficial de la programación.
+            </p>
+        </section>
+
+        <section class="formulario" id="formulario">
+            <h2>¿Vas a ir a una zambomba?</h2>
+            <p>Rellena este formulario y cuéntanos tu plan.</p>
+
+            <form action="#" method="get">
+                <p>
+                    Nombre:<br>
+                    <input type="text" name="nombre" required>
+                </p>
+
+                <p>
+                    Correo electrónico:<br>
+                    <input type="email" name="correo" required>
+                </p>
+
+                <p>
+                    ¿Cuántas personas vais?<br>
+                    <select name="personas">
+                        <option>1</option>
+                        <option>2</option>
+                        <option>3 o más</option>
+                    </select>
+                </p>
+
+                <p>
+                    ¿Qué te interesa más?<br>
+                    <input type="checkbox" name="interes" value="flamenco"> Flamenco<br>
+                    <input type="checkbox" name="interes" value="comida"> Comida y dulces<br>
+                    <input type="checkbox" name="interes" value="ambiente"> Ambiente
+                </p>
+
+                <p>
+                    Comentarios:<br>
+                    <textarea name="comentarios" rows="4"></textarea>
+                </p>
+
+                <button type="submit">Enviar</button>
+            </form>
+        </section>
+
+        <section>
+            <h2>Más información</h2>
+            <p>
+                Para consultar la programación y organizar tu visita puedes mirar la
+                web de
+                <a href="https://www.turismojerez.com/" target="_blank" rel="noopener noreferrer">Turismo de Jerez</a>.
+            </p>
+        </section>
+        </main>
+    </div>
+
+    <footer>
+        <p>Copyright &copy; Jerez de la Frontera 2026</p>
+    </footer>
+</body>
+</html>
