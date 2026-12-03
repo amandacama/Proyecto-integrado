@@ -1,0 +1,311 @@
+<!DOCTYPE html>
+<html lang="es">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <meta name="description" content="Información sobre la Semana Santa de Jerez de la Frontera: recorrido por días, tradiciones y consejos para el visitante.">
+        <title>Jerez de pasión | Semana Santa</title>
+
+        <style>
+            /* ESTILO GENERAL */
+            * {
+                box-sizing: border-box;
+            }
+
+            body {
+                font-family: Arial, sans-serif;
+                margin: 0;
+                padding: 0;
+                background-image:
+                    linear-gradient(rgba(255, 255, 255, 0.6), rgba(255, 255, 255, 0.6)),
+                    url("jrz.png");
+                background-size: cover;
+                background-position: center;
+                background-repeat: no-repeat;
+                background-attachment: fixed;
+            }
+
+            /* CABECERA (igual que la de MotoGP) */
+        header {
+                    width: 82%;
+                    margin-bottom: 10px auto 0;
+                    display: flex;
+                    align-items: center;
+                    gap: 10px;
+                    background-color: #f2f2f2d2;
+                    width: 100%;
+                    height: 75px;
+                }
+
+                header img {
+                    height: 200px;
+                    width: auto;
+                }
+
+            footer {
+                    background-color: #f2f2f2d2;
+                    padding: 6px 12px;
+                    width: 100%;
+
+            }
+
+            /* DISTRIBUCIÓN: menú lateral y contenido */
+            .distribucion {
+                width: 82%;
+                margin: 28px auto 0;
+                display: grid;
+                grid-template-columns: 190px minmax(0, 1fr);
+                gap: 28px;
+                align-items: start;
+            }
+
+            /* MENÚ LATERAL */
+            .menu-lateral {
+                padding: 17px;
+                border: 1px solid #c9c9c9;
+                border-left: 4px solid #4b2a6b;
+                border-radius: 5px;
+                background-color: #fafafa;
+            }
+
+            .menu-lateral h2 {
+                margin: 0 0 12px;
+                font-size: 17px;
+            }
+
+            .menu-lateral a {
+                display: block;
+                padding: 9px 10px;
+                margin-bottom: 8px;
+                color: #4b2a6b;
+                text-decoration: none;
+                border: 1px solid #dddddd;
+                border-radius: 4px;
+                background-color: #ffffff;
+                font-size: 14px;
+                font-weight: bold;
+            }
+
+            .menu-lateral a:last-child {
+                margin-bottom: 0;
+            }
+
+            .menu-lateral a:hover {
+                background-color: #efe8f5;
+            }
+
+            /* CONTENIDO PRINCIPAL */
+            main {
+                min-width: 0;
+            }
+
+            .titulo {
+                margin-left: 10px;
+            }
+
+            .introduccion {
+                max-width: 900px;
+            }
+
+            .introduccion h2,
+            section h2 {
+                font-size: 20px;
+                margin-bottom: 8px;
+            }
+
+            main p {
+                font-size: 15px;
+            }
+
+            .fecha {
+                display: inline-block;
+                margin: 8px 0 14px;
+                padding: 8px 13px;
+                color: #ffffff;
+                background-color: #4b2a6b;
+                border-radius: 4px;
+                font-weight: bold;
+            }
+
+            /* TARJETAS */
+            section {
+                margin-top: 34px;
+            }
+
+            .contenedor-tarjetas {
+                display: grid;
+                grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+                gap: 18px;
+                margin-top: 18px;
+            }
+
+            article {
+                border: 1px solid #c9c9c9;
+                border-top: 4px solid #4b2a6b;
+                border-radius: 5px;
+                padding: 16px;
+                background-color: #fafafa;
+            }
+
+            article h3 {
+                margin: 0 0 8px;
+                font-size: 17px;
+            }
+
+            article p {
+                margin: 0;
+                font-size: 14px;
+            }
+
+            .aviso {
+                font-size: 13px;
+                color: #555555;
+                margin-top: 15px;
+            }
+
+            a {
+                color: #4b2a6b;
+            }
+
+            /* PIE DE PÁGINA (igual que el de MotoGP) */
+            footer p {
+                font-size: 13px;
+                margin-top: 18px;
+            }
+
+            @media (max-width: 760px) {
+                header,
+                .distribucion,
+                footer {
+                    width: 90%;
+                }
+
+                .distribucion {
+                    grid-template-columns: 1fr;
+                    gap: 18px;
+                }
+
+                .menu-lateral {
+                    order: -1;
+                }
+
+                header {
+                    margin-top: 28px;
+                }
+
+                header h1 {
+                    font-size: 22px;
+                }
+            }
+        </style>
+    </head>
+
+    <body>
+        <header>
+            <div class="logo">
+                <img src="logo.png" alt="Logo de la página" width="100">
+            </div>
+        </header>
+
+        <div class="titulo">
+            <h1>SEMANA SANTA EN JEREZ</h1>
+            <hr>
+        </div>
+        <div class="distribucion">
+            <aside class="menu-lateral">
+                <h2>Navegación</h2>
+                <a href="jerez.html">← Volver al menú principal</a>
+            </aside>
+
+            <main>
+            <div class="introduccion">
+                <h2>Una semana para vivirla paso a paso</h2>
+                <p>
+                    La Semana Santa de Jerez recorre las calles con cofradías, imágenes,
+                    música y mucho sentimiento. Esta página te guía día a día para que
+                    sepas qué ver, cuándo y cómo disfrutarlo.
+                </p>
+                <p class="fecha">Próxima cita: del 21 al 28 de marzo de 2027</p>
+            </div>
+
+            <section id="recorrido">
+                <h2>Recorrido por días</h2>
+                <div class="contenedor-tarjetas">
+                    <article>
+                        <h3>Domingo de Ramos</h3>
+                        <p>Comienza la semana. Procesiones familiares con mucha presencia de niños y túnicas blancas.</p>
+                    </article>
+                    <article>
+                        <h3>Lunes y Martes Santo</h3>
+                        <p>Días más tranquilos para ver las cofradías con calma y sin tantas aglomeraciones.</p>
+                    </article>
+                    <article>
+                        <h3>Miércoles Santo</h3>
+                        <p>Ambiente recogido y estaciones de penitencia por el centro de la ciudad.</p>
+                    </article>
+                    <article>
+                        <h3>Jueves Santo</h3>
+                        <p>Uno de los días más concurridos. Conviene ir pronto para coger sitio.</p>
+                    </article>
+                    <article>
+                        <h3>Madrugada y Viernes Santo</h3>
+                        <p>La madrugada es el momento de mayor recogimiento. Por la tarde, procesiones solemnes.</p>
+                    </article>
+                    <article>
+                        <h3>Sábado y Domingo de Resurrección</h3>
+                        <p>El silencio del sábado da paso a la alegría del domingo, que cierra la semana.</p>
+                    </article>
+                </div>
+            </section>
+
+            <section id="tradiciones">
+                <h2>Tradiciones</h2>
+                <div class="contenedor-tarjetas">
+                    <article>
+                        <h3>Cofradías y pasos</h3>
+                        <p>Hermandades que procesionan con sus imágenes, nazarenos y cuerpo de costaleros.</p>
+                    </article>
+                    <article>
+                        <h3>Música</h3>
+                        <p>Bandas de cornetas, tambores y agrupaciones musicales acompañan a los pasos.</p>
+                    </article>
+                    <article>
+                        <h3>Saetas</h3>
+                        <p>Cantes flamencos que se lanzan desde balcones y esquinas al paso de las imágenes.</p>
+                    </article>
+                    <article>
+                        <h3>Gastronomía</h3>
+                        <p>Torrijas, pestiños y platos de vigilia propios de estas fechas.</p>
+                    </article>
+                </div>
+            </section>
+
+            <section id="consejos">
+                <h2>Consejos para el visitante</h2>
+                <div class="contenedor-tarjetas">
+                    <article>
+                        <h3>Consulta los horarios</h3>
+                        <p>Los itinerarios y horas cambian cada año: mira el programa oficial antes de ir.</p>
+                    </article>
+                    <article>
+                        <h3>Llega con tiempo</h3>
+                        <p>Las calles principales se llenan pronto, sobre todo en Jueves y Viernes Santo.</p>
+                    </article>
+                    <article>
+                        <h3>Respeta el recogimiento</h3>
+                        <p>Evita cruzar el cortejo y mantén silencio durante el paso de las imágenes.</p>
+                    </article>
+                </div>
+                <p class="aviso">
+                    Las fechas indicadas corresponden a la Semana Santa de 2027. Para consultar
+                    horarios e itinerarios concretos, revisa la información oficial antes de la visita.
+                </p>
+            </section>
+            </main>
+        </div>
+
+        <footer>
+            <p>Copyright &copy; Jerez de la Frontera nov,02,2026</p>
+        </footer>
+    </body>
+</html>

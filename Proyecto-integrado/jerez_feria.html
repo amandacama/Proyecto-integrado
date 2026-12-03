@@ -1,0 +1,334 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Información sobre la Feria del Caballo de Jerez de la Frontera: fechas, recinto, tradiciones y consejos para el visitante.">
+    <title>Jerez a caballo | Feria del Caballo</title>
+
+    <style>
+        /* ESTILO GENERAL */
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            background-image:
+                linear-gradient(rgba(255, 255, 255, 0.6), rgba(255, 255, 255, 0.6)),
+                url("jrz.png");
+            background-size: cover;
+            background-position: center;
+            background-repeat: no-repeat;
+            background-attachment: fixed;
+            display: flex;
+            flex-direction: column;
+            min-height: 100vh;
+        }
+
+        /* CABECERA (igual que la de MotoGP) */
+       header {
+                width: 82%;
+                margin-bottom: 10px auto 0;
+                display: flex;
+                align-items: center;
+                gap: 10px;
+                background-color: #f2f2f2d2;
+                width: 100%;
+                height: 75px;
+            }
+
+            header img {
+                height: 200px;
+                width: auto;
+            }
+
+         footer {
+                background-color: #f2f2f2d2;
+                padding: 6px 12px;
+                width: 100%;
+                margin-top: auto;
+        }
+
+        /* DISTRIBUCIÓN: menú lateral y contenido */
+        .distribucion {
+            width: 82%;
+            margin: 28px auto 0;
+            display: grid;
+            grid-template-columns: 190px minmax(0, 1fr);
+            gap: 28px;
+            align-items: start;
+        }
+
+        /* MENÚ LATERAL */
+        .menu-lateral {
+            padding: 17px;
+            border: 1px solid #c9c9c9;
+            border-left: 4px solid #b8860b;
+            border-radius: 5px;
+            background-color: #fafafa;
+        }
+
+        .menu-lateral h2 {
+            margin: 0 0 12px;
+            font-size: 17px;
+        }
+
+        .menu-lateral a {
+            display: block;
+            padding: 9px 10px;
+            color: #7a5806;
+            text-decoration: none;
+            border: 1px solid #dddddd;
+            border-radius: 4px;
+            background-color: #ffffff;
+            font-size: 14px;
+            font-weight: bold;
+        }
+
+        .menu-lateral a:hover {
+            background-color: #f7efd9;
+        }
+
+        /* CONTENIDO PRINCIPAL */
+        main {
+            min-width: 0;
+        }
+
+        .titulo {
+            margin-left: 10px;
+        }
+
+        .introduccion {
+            max-width: 900px;
+        }
+
+        .introduccion h2,
+        section h2 {
+            font-size: 20px;
+            margin-bottom: 8px;
+        }
+
+        main p {
+            font-size: 15px;
+        }
+
+        .fecha {
+            display: inline-block;
+            margin: 8px 0 14px;
+            padding: 8px 13px;
+            color: #ffffff;
+            background-color: #b8860b;
+            border-radius: 4px;
+            font-weight: bold;
+        }
+
+        /* TARJETAS */
+        section {
+            margin-top: 34px;
+        }
+
+        .contenedor-tarjetas {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+            gap: 18px;
+            margin-top: 18px;
+        }
+
+        article {
+            border: 1px solid #c9c9c9;
+            border-top: 4px solid #b8860b;
+            border-radius: 5px;
+            padding: 16px;
+            background-color: #fafafa;
+        }
+
+        article h3 {
+            margin: 0 0 8px;
+            font-size: 17px;
+        }
+
+        article p {
+            margin: 0;
+            font-size: 14px;
+        }
+
+        /* DATOS EXTRA */
+        .datos {
+            margin-top: 35px;
+            padding: 18px 20px;
+            border-left: 4px solid #b8860b;
+            background-color: #f3f3f3;
+        }
+
+        .datos ul {
+            padding-left: 21px;
+            margin-bottom: 0;
+        }
+
+        .aviso {
+            font-size: 13px;
+            color: #555555;
+            margin-top: 15px;
+        }
+
+        a {
+            color: #7a5806;
+        }
+
+        /* PIE DE PÁGINA (igual que el de MotoGP) */
+        footer p {
+            font-size: 13px;
+            margin-top: 18px;
+        }
+
+        @media (max-width: 760px) {
+            header,
+            .distribucion,
+            footer {
+                width: 90%;
+            }
+
+            .distribucion {
+                grid-template-columns: 1fr;
+                gap: 18px;
+            }
+
+            .menu-lateral {
+                order: -1;
+            }
+
+            header {
+                margin-top: 28px;
+            }
+
+            header h1 {
+                font-size: 22px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <header>
+        <div class="logo">
+            <img src="logo.png" alt="Logo de la página" width="100">
+        </div>
+    </header>
+
+    <div class="titulo">
+        <h1>FERIA DEL CABALLO DE JEREZ</h1>
+        <hr>
+    </div>
+    <div class="distribucion">
+        <aside class="menu-lateral">
+            <h2>Navegación</h2>
+            <a href="jerez.html">← Volver al menú principal</a>
+        </aside>
+
+        <main>
+        <div class="introduccion">
+            <h2>La fiesta grande de Jerez</h2>
+            <p>
+                La Feria del Caballo llena Jerez de color, música y tradición. Es una
+                fiesta de Interés Turístico Internacional que se celebra en el Parque
+                González Hontoria, con el caballo como gran protagonista y ocho días
+                de paseos, casetas, flamenco y concursos ecuestres.
+            </p>
+            <p class="fecha">Próxima cita: del 24 de abril al 1 de mayo de 2027</p>
+            <p>
+                En 2027 la Feria cumple su 60 aniversario, por lo que se esperan
+                actividades especiales para conmemorarlo.
+            </p>
+        </div>
+
+        <section>
+            <h2>Qué ver y hacer</h2>
+            <p>Estos son algunos de los momentos y lugares que no te puedes perder:</p>
+
+            <div class="contenedor-tarjetas">
+                <article>
+                    <h3>Parque González Hontoria</h3>
+                    <p>
+                        Es el recinto donde se celebra la Feria. Durante la semana se llena
+                        de casetas, calles iluminadas y ambiente de fiesta.
+                    </p>
+                </article>
+
+                <article>
+                    <h3>La Portada y el alumbrado</h3>
+                    <p>
+                        La Feria arranca con el encendido del alumbrado. Es uno de los
+                        momentos más esperados y marca el comienzo oficial de la fiesta.
+                    </p>
+                </article>
+
+                <article>
+                    <h3>El paseo de caballos</h3>
+                    <p>
+                        Jinetes y carruajes recorren el Real. Es una de las imágenes más
+                        características de la Feria, sobre todo a mediodía.
+                    </p>
+                </article>
+
+                <article>
+                    <h3>Concursos ecuestres</h3>
+                    <p>
+                        Durante la semana se celebran pruebas y concursos con caballos de
+                        pura raza, como el Concurso Internacional de Atalajes Tradicionales.
+                    </p>
+                </article>
+
+                <article>
+                    <h3>Casetas, flamenco y sevillanas</h3>
+                    <p>
+                        Las casetas son el corazón social de la Feria. Allí se come, se
+                        baila y se canta, con el flamenco muy presente en Jerez.
+                    </p>
+                </article>
+
+                <article>
+                    <h3>Fuegos artificiales</h3>
+                    <p>
+                        La Feria suele despedirse con un castillo de fuegos artificiales
+                        al final de la semana.
+                    </p>
+                </article>
+            </div>
+        </section>
+
+        <section class="datos">
+            <h2>Datos curiosos</h2>
+            <ul>
+                <li>Su origen está en las antiguas ferias de ganado de Jerez, con más de 500 años de historia.</li>
+                <li>Está declarada Fiesta de Interés Turístico Internacional.</li>
+                <li>El acceso al recinto es libre y las casetas públicas son gratuitas.</li>
+                <li>El traje de flamenca y el traje corto son la vestimenta típica de estos días.</li>
+                <li>La Feria de Jerez se celebra después de la Feria de Abril de Sevilla.</li>
+            </ul>
+            <p class="aviso">
+                Las fechas corresponden a la edición de 2027, acordadas por la Mesa del Turismo
+                de Jerez. Para consultar horarios, programa y novedades, revisa la información
+                oficial del Ayuntamiento antes de la visita.
+            </p>
+        </section>
+
+        <section>
+            <h2>Más información</h2>
+            <p>
+                Puedes consultar el programa y las novedades en la web del
+                <a href="https://www.jerez.es/" target="_blank" rel="noopener noreferrer">Ayuntamiento de Jerez</a>
+                y organizar tu visita con
+                <a href="https://www.turismojerez.com/" target="_blank" rel="noopener noreferrer">Turismo de Jerez</a>.
+            </p>
+        </section>
+        </main>
+    </div>
+
+    <footer>
+        <p>Copyright &copy; Jerez de la Frontera nov,02,2026</p>
+    </footer>
+</body>
+</html>

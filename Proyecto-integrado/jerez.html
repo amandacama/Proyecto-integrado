@@ -1,130 +1,198 @@
-
 <!DOCTYPE html>
 <html lang="es">
 
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Festividades Jerez</title>
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title class="">Festividades Jerez</title>
 
-    <style>
+        <style>
+            /* ESTILO GENERAL */
+            body {
+                font-family: Arial, sans-serif;
+                margin: 0;
+                padding: 0;
+                
+            }
+
+            body {
+            background-image:
+                linear-gradient(rgba(255, 255, 255, 0.6), rgba(255, 255, 255, 0.6)),
+                url("jrz.png");
+            background-size: cover;
+            background-position: center;
+            background-repeat: no-repeat;
+            background-attachment: fixed;
+            }
+
+            /* CABECERA */
+            header {
+                width: 82%;
+                margin-bottom: 10px auto 0;
+                display: flex;
+                align-items: center;
+                gap: 30px;
+                background-color: #f2f2f2d2;
+                width: 100%;
+                height: 75px;
+            }
+            
+            header img {
+                height: 200px;
+                width: auto;
+            }
+            h1 {
+                margin: 0;
+            }
+
+            header h1 {
+                font-size: 24px;
+                margin-bottom: 14px;
+            }
+
+            header hr {
+                border: 0;
+                border-top: 1px solid gray;
+                width: 100%;
+            }
+            /* CONTENIDO PRINCIPAL */
+            main {
+                width: 82%;
+                margin: auto;
+            }
+
+            main p {
+                font-size: 14px;
+            }
+
+            main a{
+                text-decoration: none;
+            }
+
+        
+            .aling {
+                
+            }
+
+            /* SECCIÓN DE FESTIVIDADES */
+            section {
+                margin-top: 40px;
+            }
+
+            /* CUADROS DE FESTIVIDADES */
+            article {
+                width: 258px;
+                height: 71px;
+                border: 1px solid black;
+                margin: 0 auto 39px;
+                padding: 8px 6px;
+                box-sizing: border-box;
+            }
 
 
-/* ESTILO GENERAL */
-body {
-    font-family: Arial, sans-serif;
-    margin: 0;
-    padding: 0;
-}
+            /*Fotos de las cuatro festividades*/
+            .filab{
+                display: flex;
+                flex-wrap: wrap;
+                justify-content: center;
+                align-items: center;
+                gap: 90px;
+                max-width: 100%;
+            }
 
-/* CABECERA */
-header {
-    width: 82%;
-    margin: 45px auto 0;
-}
+            .filab img {
+                width: 310px;
+                height: 265px;
+                object-fit:cover;
 
-header h1 {
-    font-size: 24px;
-    margin-bottom: 14px;
-}
-
-header hr {
-    border: 0;
-    border-top: 1px solid gray;
-    width: 100%;
-}
-/* CONTENIDO PRINCIPAL */
-main {
-    width: 82%;
-    margin: auto;
-}
-
-main p {
-    font-size: 14px;
-}
-
-/* SECCIÓN DE FESTIVIDADES */
-section {
-    margin-top: 40px;
-}
-
-/* CUADROS DE FESTIVIDADES */
-article {
-    width: 258px;
-    height: 71px;
-    border: 1px solid black;
-    margin: 0 auto 39px;
-    padding: 8px 6px;
-    box-sizing: border-box;
-}
-
-article p {
-    margin-top: 0;
-    margin-bottom: 14px;
-}
-
-/* PIE DE PÁGINA */
-footer {
-    width: 82%;
-    margin: 49px auto 0;
-}
-
-footer hr {
-    border: 0;
-    border-top: 1px solid gray;
-    width: 100%;
-}
-footer p {
-    font-size: 14px;
-    margin-top: 27px;
-}
+            }
 
 
-    </style>
+    
 
-</head>
+            article p {
+                margin-top: 0;
+                margin-bottom: 14px;
+            }
 
-<body>
+            /* PIE DE PÁGINA */
+            footer {
+                background-color: #f2f2f2d2;
+                padding: 6px 12px;
+            }
 
-    <header>
-        <h1>FESTIVIDADES JEREZ</h1>
-        <hr>
-    </header>
+            article { 
+                text-align: center;
+                padding-top: 25px;
+                background-color: #f2f2f2d2;
+            }
 
-    <main>
+            .sema:hover {
+                background-color: #ebffca;
+            }
 
-        <p>Introducción</p>
+            .mgp:hover {
+                background-color: #ffebca;
+            }
 
-        <p>Aqui ira el texto de la introduccion a la pagina </p>
+            .fer:hover {
+                background-color: #caebff; 
+            }
 
-        <section>
+            .zamb:hover {
+                background-color: #ffcaeb;
+            }
+        </style>
 
-            <article>
-                <p>Semana Santa(amanda)</p>
-            </article>
+    </head>
 
-            <article>
-                <p>MotoGP (antonio)</p>
-                <p>(Sorteo de entradas)</p>
-            </article>
+    <body>
 
-            <article>
-                <p>Feria del caballo (amanda)</p>
-            </article>
+        <header>
+            <div class="logo">
+                <img src="logo.png" alt="Logo de la página" width="100">
+            </div>
+        </header>
+            <br><br>
+        
+        <main>
+            
+            <h1 style="color: #5a4302;" class="bj">Festividades de Jerez</h1>
+                <hr>
+            <p>Esta página reúne las celebraciones más representativas de Jerez
+                de la Frontera a lo largo del año, reflejando la variedad 
+                cultural y festiva que define la ciudad. Tanto si buscas tradición, 
+                velocidad,ambiente de feria o música navideña en la calle, aquí encontrarás
+                sus fiestas principales la información que buscas.</p>
+            <p>Elige apartado y métete de lleno en la fiesta de Jerez.</p>
 
-            <article>
-                <p>Zambombas(antonio)</p>
-            </article>
+            <section class="align">
+                <article class="sema">
+                    <a href="jerez_semana_santa.html">Semana Santa</a>
+                </article>
 
-        </section>
+                <article class="mgp">
+                    <a href="jerez_motos .html">MotoGP</a>
+                </article>
 
-    </main>
+                <article class="fer">
+                    <a href="jerez_feria.html">Feria del caballo</p>
+                </article>
 
-    <footer>
-        <hr>
-        <p>Copyright Festi</p>
-    </footer>
-
-</body>
-
+                <article class="zamb">
+                    <a href="jerez_zambombas.html">Zambombas</a>
+                </article>
+            </section>
+            <br><br><br>
+             <div class="filab">
+                    <img src="seman.jpeg" alt="semana">
+                    <img src="brumbrum.jpg" alt="moto"> 
+                    <img src="feria.jpg" alt="feria">
+                    <img src="zmbas.png" alt="zambomba">
+            </div>     
+        </main>
+         <footer>
+            <p>Copyright &copy; Jerez de la Frontera nov,02,2026</p>
+        </footer>
+    </body>
 </html>
