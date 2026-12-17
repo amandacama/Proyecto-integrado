@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Tomb Raider</title>
+        <link href="añadir.css" rel="stylesheet" />
+    </head>
+
+    <body>
+        <header>
+            <div class="logo">
+                <img src="tr.png">
+            </div>
+
+        <nav>
+            <ul class="lineal">
+            <li><a href="index.html" style="color: rgb(238, 212, 212);">Inicio</a></li>
+            <li><a href="añadir.html" style="color: rgb(239, 226, 226);">Agregar en el carrito</a></li>
+            </ul>
+        </nav>
+        </header>
+
+        <main>
+            <h1>Añadir un producto</h1>
+                <div class="recuadro">
+                <p>Estás en una página totalmente segura.</p>
+                </div>
+                <br><br><br><br>
+            <form method="post">
+                Usuario: <input type="text" required> <br><br>
+                Correo electrónico: <input type="email" required><br><br>
+                Contraseña: <input type="password" required><br><br>
+
+
+                <br>¿Qué juego de la saga desea agregar en su carrito? 
+                <select id="Sagas">
+                    <option value="Clásica">Clásica</option>
+                    <option value="Legend">Legend</option>
+                    <option value="Survivor">Survivor</option>
+                </select>
+
+                <p>Si desea agregar en su carrito varios juegos individuales sin importar la Saga
+                    seleccione los siguientes juegos:</p>
+                <input type="checkbox" name="clasica" value="Tomb Raider (1996)">Tomb Raider (1996) <br>
+                <input type="checkbox" name="clasica" value="Tomb Raider II (1997)">Tomb Raider II (1997) <br>
+                <input type="checkbox" name="clasica" value="Tomb Raider III: Adventures of Lara Croft (1998)">Tomb Raider III: Adventures of Lara Croft (1998) <br>
+                <input type="checkbox" name="clasica" value="Tomb Raider: Legend (2006)">Tomb Raider: Legend (2006) <br>
+                <input type="checkbox" name="clasica" value="Tomb Raider: Anniversary (2007)">Tomb Raider: Anniversary (2007) <br>
+                <input type="checkbox" name="clasica" value="Tomb Raider: Underworld">Tomb Raider: Underworld (2008) <br>
+                <input type="checkbox" name="clasica" value="Tomb Raider (2013)">Tomb Raider (2013) <br>
+                <input type="checkbox" name="clasica" value="Rise of the Tomb Raider (2015)">Rise of the Tomb Raider (2015) <br>
+                <input type="checkbox" name="clasica" value="Shadow of the Tomb Raider(2018)">Shadow of the Tomb Raider(2018) <br>
+                
+
+                <br><br><br>
+                <input type="checkbox">He aceptado los términos <br><br>
+                <button>Enviar al carrito</button>
+            </form>
+            <br><br>
+        </main>
+         <footer>
+            <p> Copyright &copy; Tomb Raider. Todos los derechos reservados. Diseñado por Amanda Cama
+                <br><br>Cualquier duda contactanos por tmbrcs@gmail.com
+            </p>
+        </footer>
+    </body>
+</html>
